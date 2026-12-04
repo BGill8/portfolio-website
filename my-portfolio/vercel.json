@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/st521",
+      "destination": "https://521-study-guide.vercel.app/st521"
+    },
+    {
+      "source": "/st521/:path*",
+      "destination": "https://521-study-guide.vercel.app/st521/:path*"
+    }
+  ]
+}
