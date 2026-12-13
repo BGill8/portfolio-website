@@ -53,6 +53,17 @@ const ProjectSection = ({ projectsData }: ProjectSectionProps) => {
                   {project.description}
                 </p>
 
+                {project.highlights && project.highlights.length > 0 && (
+                  <div className="space-y-1.5 text-xs text-[#cfcecd] font-sans leading-relaxed mb-4">
+                    {project.highlights.map((point, i) => (
+                      <div key={i} className="flex items-start gap-2">
+                        <span className="font-mono text-[#8e8b8b] flex-shrink-0 select-none">[*]</span>
+                        <span>{point}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
                 {/* Technologies */}
                 {project.technologies && project.technologies.length > 0 && (
                   <div className="flex flex-wrap gap-1.5 mb-4">
@@ -86,11 +97,17 @@ const ProjectSection = ({ projectsData }: ProjectSectionProps) => {
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-[#03B000] hover:text-emerald-300 transition-colors"
                     >
                       <span>launch app</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </a>
+                  )}
+
+                  {!project.githubUrl && !project.liveUrl && (
+                    <span className="text-[#656363]">private repo</span>
                   )}
                 </div>
 
