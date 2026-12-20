@@ -19,7 +19,7 @@ const CertificationsSection = ({ certificationsData }: CertificationsSectionProp
         <div className="space-y-2">
           <div className="inline-flex items-center gap-2 text-xs font-mono text-[#8e8b8b]">
             <span className="text-white">[*]</span>
-            <span>INDUSTRY_CREDENTIALS [3_VERIFIED]</span>
+            <span>INDUSTRY_CREDENTIALS [{certifications.length}_VERIFIED]</span>
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white font-sans">
             Certifications &amp; Badges

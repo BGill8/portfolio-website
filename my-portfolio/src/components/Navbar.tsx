@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useState } from 'react';
 import { HiMenu, HiX } from 'react-icons/hi';
 import { Award, FileText } from 'lucide-react';
-import { CREDLY_PROFILE_URL, GITHUB_URL, LINKEDIN_URL } from '@/lib/constants';
+import { CREDLY_PROFILE_URL, DEFAULT_CERTIFICATIONS, GITHUB_URL, LINKEDIN_URL } from '@/lib/constants';
 
 interface NavbarProps {
   resumeUrl?: string;
@@ -27,9 +27,11 @@ const Navbar = ({ resumeUrl = '/resume.pdf' }: NavbarProps) => {
     setImageIndex((prevIndex) => (prevIndex + 1) % profileImages.length);
   };
 
+  const certCount = DEFAULT_CERTIFICATIONS.length;
+
   const navLinks = [
     { label: 'About', href: '/#about' },
-    { label: 'Certifications', href: '/#certifications', badge: '3' },
+    { label: 'Certifications', href: '/#certifications', badge: String(certCount) },
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
     { label: 'DCF Model', href: '/finance/dcf' },
@@ -97,7 +99,7 @@ const Navbar = ({ resumeUrl = '/resume.pdf' }: NavbarProps) => {
             title="View Credly Badges"
           >
             <Award className="w-3 h-3 text-[#cfcecd]" />
-            <span>Badges [3]</span>
+            <span>Badges [{certCount}]</span>
           </a>
 
           {resumeUrl && (
@@ -147,7 +149,7 @@ const Navbar = ({ resumeUrl = '/resume.pdf' }: NavbarProps) => {
               rel="noopener noreferrer"
               className="text-[#cfcecd] hover:text-white"
             >
-              Credly [3 Badges]
+              Credly [{certCount} Badges]
             </a>
             <span className="text-[#3b3939]">|</span>
             <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="text-[#8e8b8b] hover:text-white">

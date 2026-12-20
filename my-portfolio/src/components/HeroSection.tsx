@@ -6,6 +6,7 @@ import { ArrowRight, Award, Check, Copy, ExternalLink, FileText, Terminal } from
 import {
   CONTACT_EMAIL,
   CREDLY_PROFILE_URL,
+  DEFAULT_CERTIFICATIONS,
   GITHUB_URL,
   LINKEDIN_URL,
 } from '@/lib/constants';
@@ -24,6 +25,7 @@ const TERMINAL_COMMANDS: Record<string, string> = {
 const HeroSection = ({ resumeUrl = '/resume.pdf' }: HeroSectionProps) => {
   const [activeTab, setActiveTab] = useState<'curl' | 'npx' | 'python' | 'status'>('curl');
   const [copied, setCopied] = useState(false);
+  const certCount = DEFAULT_CERTIFICATIONS.length;
 
   const handleCopy = () => {
     navigator.clipboard.writeText(TERMINAL_COMMANDS[activeTab]);
@@ -107,7 +109,7 @@ const HeroSection = ({ resumeUrl = '/resume.pdf' }: HeroSectionProps) => {
               href="#certifications"
               className="inline-flex items-center gap-2 bg-[#ffffff] hover:bg-[#e4e2e2] text-[#131111] font-semibold px-4 py-2 rounded-[3px] transition-colors"
             >
-              <span>Certifications [3]</span>
+              <span>Certifications [{certCount}]</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
 
@@ -199,7 +201,7 @@ const HeroSection = ({ resumeUrl = '/resume.pdf' }: HeroSectionProps) => {
               </div>
               <div className="py-2 flex justify-between">
                 <span className="text-[#8e8b8b]">CREDENTIALS</span>
-                <span className="text-white">3 Verified (AWS &amp; GCP)</span>
+                <span className="text-white">{certCount} Verified (AWS &amp; GCP)</span>
               </div>
               <div className="py-2 flex justify-between">
                 <span className="text-[#8e8b8b]">LOCATION</span>
@@ -215,7 +217,7 @@ const HeroSection = ({ resumeUrl = '/resume.pdf' }: HeroSectionProps) => {
                 className="w-full flex items-center justify-center gap-2 py-2 text-xs font-mono text-[#cfcecd] hover:text-white bg-[#1a1919] hover:bg-[#222020] border border-[#2e2c2c] rounded-[3px] transition-colors"
               >
                 <Award className="w-3.5 h-3.5 text-[#8e8b8b]" />
-                <span>Verify on Credly [3 Badges]</span>
+                <span>Verify on Credly [{certCount} Badges]</span>
                 <ExternalLink className="w-3 h-3 text-[#656363]" />
               </a>
             </div>
