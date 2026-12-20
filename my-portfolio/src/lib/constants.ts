@@ -4,11 +4,11 @@ export const CREDLY_PROFILE_URL = 'https://www.credly.com/users/brandonkngill/ba
 export const GITHUB_URL = 'https://github.com/BGill8';
 export const LINKEDIN_URL = 'https://linkedin.com/in/brandonkngill';
 export const INSTAGRAM_URL = 'https://instagram.com/brandonkngill';
-export const CONTACT_EMAIL = 'brandongill9432@gmail.com';
+export const CONTACT_EMAIL = 'brandonkngill@gmail.com';
 
 export const DEFAULT_ABOUT: About = {
   headline: "Brandon Gill",
-  subheadline: "M.S. in Computer Science (Artificial Intelligence) at Oregon State University",
+  subheadline: "M.S. in Artificial Intelligence at Oregon State University",
   bio: "Graduate student at Oregon State University specializing in Machine Learning and Artificial Intelligence. Building scalable autonomous agent workflows, distributed LLM orchestration pipelines, and cloud-native infrastructure.",
   resumeUrl: "/resume.pdf",
 };
@@ -112,9 +112,9 @@ export const DEFAULT_EXPERIENCES: Experience[] = [
     title: 'Full Stack Developer',
     organization: 'Beaverhacks',
     location: 'Corvallis, OR',
-    dates: 'May 2025 – Present',
+    dates: 'May 2025 – Feb 2026',
     description: [
-      'Optimized API endpoints and database queries within a 5-person Agile team, handling a 10x traffic spike with sub-200ms latency.',
+      'Engineered backend infrastructure and secure role-based API endpoints within a 5+ developer Agile team to scale Oregon’s largest hackathon from 50 to 300+ active participants with sub-200ms latency.',
       'Developed dynamic, role-based dashboards using Next.js and TypeScript, reducing administrative project management time by 50% through automated workflows.',
       "Engineered a full-stack web portal for Oregon State's BeaverHacks program, utilizing Next.js, React, and PostgreSQL for submissions and scoring.",
     ],
@@ -208,6 +208,7 @@ export const DEFAULT_SKILL_CATEGORIES = [
     skills: [
       'Next.js 16',
       'React 19',
+      'Pandas',
       'Supabase (PostgreSQL / RLS)',
       'Node.js',
       'Flask',
@@ -270,9 +271,9 @@ export const DEFAULT_PROJECTS: Project[] = [
   {
     _id: 'proj-nuclei-segmentation',
     title: 'Automatic Cell Nuclei Instance Segmentation',
-    description: 'Engineered a custom multi-task U-Net architecture from scratch to perform automated instance segmentation, simultaneously predicting semantic footprints and spatial distance maps across 670 microscopy images and 20,000+ individual nucleus masks. Combined a compound loss function (BCE, Dice, MSE) with Marker-Controlled Watershed post-processing to separate dense overlapping cellular structures, placing in the 72nd percentile of the 2018 Data Science Bowl.',
+    description: 'Engineered a custom multi-task U-Net architecture from scratch to perform automated instance segmentation, simultaneously predicting semantic footprints and spatial distance maps across 670 microscopy images and 20,000+ individual nucleus masks. Combined a compound loss function (BCE, Dice, MSE) with Marker-Controlled Watershed post-processing, achieving 0.482 Validation mAP (72nd percentile of the 2018 Data Science Bowl).',
     technologies: ['Python', 'PyTorch', 'Multi-Task Learning', 'U-Net', 'Computer Vision'],
-    githubUrl: 'https://github.com/BGill8',
+    githubUrl: 'https://github.com/BGill8/Cell-Segmentation-Deep-Learning',
     orderRank: 5,
   },
   {

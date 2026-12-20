@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { ArrowRight, Award, Check, Copy, ExternalLink, FileText, Terminal } from 'lucide-react';
+import { ArrowRight, Award, Check, Copy, ExternalLink, FileText } from 'lucide-react';
 import {
   CONTACT_EMAIL,
   CREDLY_PROFILE_URL,
@@ -120,14 +120,6 @@ const HeroSection = ({ resumeUrl = '/resume.pdf' }: HeroSectionProps) => {
               <span>Projects</span>
             </a>
 
-            <a
-              href="/finance/dcf"
-              className="inline-flex items-center gap-2 bg-[#1a1919] hover:bg-[#222020] text-[#cfcecd] border border-[#3b3939] px-4 py-2 rounded-[3px] transition-colors"
-            >
-              <Terminal className="w-3.5 h-3.5 text-[#8e8b8b]" />
-              <span>DCF Model</span>
-            </a>
-
             {resumeUrl && (
               <a
                 href={resumeUrl}
@@ -189,7 +181,7 @@ const HeroSection = ({ resumeUrl = '/resume.pdf' }: HeroSectionProps) => {
             <div className="divide-y divide-[#2e2c2c] font-mono text-xs">
               <div className="py-2 flex justify-between">
                 <span className="text-[#8e8b8b]">DEGREE</span>
-                <span className="text-white font-medium">M.S. Computer Science (AI)</span>
+                <span className="text-white font-medium">M.S. Artificial Intelligence</span>
               </div>
               <div className="py-2 flex justify-between">
                 <span className="text-[#8e8b8b]">INSTITUTION</span>

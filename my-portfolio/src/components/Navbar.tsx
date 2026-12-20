@@ -34,7 +34,6 @@ const Navbar = ({ resumeUrl = '/resume.pdf' }: NavbarProps) => {
     { label: 'Certifications', href: '/#certifications', badge: String(certCount) },
     { label: 'Experience', href: '/#experience' },
     { label: 'Projects', href: '/#projects' },
-    { label: 'DCF Model', href: '/finance/dcf' },
     { label: 'Skills', href: '/#skills' },
     { label: 'Contact', href: '/#contact' },
   ];

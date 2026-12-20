@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { Check, Copy, Send } from 'lucide-react';
 import {
   CONTACT_EMAIL,
@@ -87,6 +88,15 @@ const ContactSection = () => {
 
           <span className="text-[11px] text-[#656363]">© 2026 Brandon Gill</span>
         </div>
+      </div>
+
+      <div className="mt-6 text-center">
+        <Link
+          href="/finance/dcf"
+          className="font-mono text-[10px] text-[#3b3939] hover:text-[#656363] transition-colors"
+        >
+          dcf
+        </Link>
       </div>
     </section>
   );
